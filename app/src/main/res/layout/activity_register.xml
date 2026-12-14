@@ -1,0 +1,81 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="25dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Create Account"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#075985"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Join FreshWave today!"
+        android:textSize="15sp"
+        android:textColor="#64748B"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/etFullName"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Full name"
+        android:textColor="@color/black"
+        android:inputType="textPersonName"
+        android:layout_marginTop="25dp"/>
+
+    <EditText
+        android:id="@+id/etPhone"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Phone number"
+        android:textColor="@color/black"
+        android:inputType="phone"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/etRegisterEmail"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Email address"
+        android:textColor="@color/black"
+        android:inputType="textEmailAddress"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/etRegisterPassword"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Create password"
+        android:textColor="@color/black"
+        android:inputType="textPassword"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/btnCreateAccount"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="CREATE ACCOUNT"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#087EAE"
+        android:layout_marginTop="25dp"/>
+
+    <TextView
+        android:id="@+id/tvGoLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Already have an account? Login"
+        android:textColor="#087EAE"
+        android:textSize="15sp"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>

@@ -1,0 +1,71 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FreshWave"
+        android:textSize="38sp"
+        android:textStyle="bold"
+        android:textColor="#087EAE"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fresh clothes. Fresh beginnings."
+        android:textSize="16sp"
+        android:textColor="#64748B"
+        android:layout_marginTop="8dp"/>
+
+    <ImageView
+        android:id="@+id/imgFreshWave"
+        android:layout_width="match_parent"
+        android:layout_height="230dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/freshwave_main_illustration"
+        android:scaleType="fitCenter"
+        android:contentDescription="FreshWave laundry illustration"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Laundry made easier."
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:textColor="#075985"
+        android:layout_marginTop="15dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Book. Wash. Relax."
+        android:textSize="15sp"
+        android:textColor="#64748B"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="LOGIN"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#087EAE"
+        android:layout_marginTop="25dp"/>
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="CREATE ACCOUNT"
+        android:textColor="#087EAE"
+        android:backgroundTint="#E0F2FE"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

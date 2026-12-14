@@ -1,0 +1,159 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Order Management"
+            android:textColor="#075985"
+            android:textSize="27sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Review and manage customer laundry bookings."
+            android:textColor="#64748B"
+            android:textSize="15sp"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Order Status"
+            android:textColor="#075985"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp" />
+
+        <Spinner
+            android:id="@+id/spinnerOrderStatus"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#087EAE" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#E0F2FE"
+            android:layout_marginTop="22dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Booking Details"
+                android:textColor="#075985"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvOrderCustomer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Customer: No order selected"
+                android:textColor="#075985"
+                android:textSize="16sp"
+                android:layout_marginTop="15dp" />
+
+            <TextView
+                android:id="@+id/tvOrderPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phone: -"
+                android:textColor="#075985"
+                android:textSize="16sp"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:id="@+id/tvOrderQuantity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Baskets: -"
+                android:textColor="#075985"
+                android:textSize="16sp"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:id="@+id/tvOrderDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Service date: -"
+                android:textColor="#075985"
+                android:textSize="16sp"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:id="@+id/tvOrderMethod"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Delivery method: -"
+                android:textColor="#075985"
+                android:textSize="16sp"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:id="@+id/tvOrderLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Location: -"
+                android:textColor="#075985"
+                android:textSize="16sp"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:id="@+id/tvOrderTotal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total: KSh 0"
+                android:textColor="#087EAE"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="15dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvCurrentStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Current status: Pending"
+            android:textColor="#087EAE"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnUpdateOrderStatus"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Update Order Status"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#087EAE"
+            android:layout_marginTop="15dp" />
+
+        <Button
+            android:id="@+id/btnBackOwnerDashboard"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Back to Owner Dashboard"
+            android:textAllCaps="false"
+            android:textColor="#075985"
+            android:backgroundTint="#E0F2FE"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,176 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Review Your Booking"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#075985"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Please check your details before confirming."
+            android:textSize="15sp"
+            android:textColor="#64748B"
+            android:layout_marginTop="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:elevation="2dp"
+            android:layout_marginTop="25dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CUSTOMER DETAILS"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#087EAE"/>
+
+            <TextView
+                android:id="@+id/tvConfirmName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Customer:"
+                android:textSize="16sp"
+                android:textColor="#334155"
+                android:layout_marginTop="15dp"/>
+
+            <TextView
+                android:id="@+id/tvConfirmPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phone:"
+                android:textSize="16sp"
+                android:textColor="#334155"
+                android:layout_marginTop="12dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E2E8F0"
+                android:layout_marginTop="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LAUNDRY DETAILS"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#087EAE"
+                android:layout_marginTop="20dp"/>
+
+            <TextView
+                android:id="@+id/tvConfirmQuantity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Baskets:"
+                android:textSize="16sp"
+                android:textColor="#334155"
+                android:layout_marginTop="15dp"/>
+
+            <TextView
+                android:id="@+id/tvConfirmMethod"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Collection method:"
+                android:textSize="16sp"
+                android:textColor="#334155"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:id="@+id/tvConfirmLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Location:"
+                android:textSize="16sp"
+                android:textColor="#334155"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:id="@+id/tvConfirmDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Preferred date:"
+                android:textSize="16sp"
+                android:textColor="#334155"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:id="@+id/tvConfirmInstructions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Special instructions:"
+                android:textSize="16sp"
+                android:textColor="#334155"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E0F2FE"
+            android:padding="20dp"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AMOUNT PAYABLE"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#075985"/>
+
+            <TextView
+                android:id="@+id/tvConfirmTotal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total: KSh 450"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#087EAE"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnConfirmBooking"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="CONFIRM BOOKING"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#087EAE"
+            android:layout_marginTop="25dp"/>
+
+        <Button
+            android:id="@+id/btnEditBooking"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="GO BACK AND EDIT"
+            android:textColor="#087EAE"
+            android:backgroundTint="#E0F2FE"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

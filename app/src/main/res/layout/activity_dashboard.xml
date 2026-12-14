@@ -1,0 +1,121 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FreshWave"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#087EAE"/>
+
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome to FreshWave!"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#075985"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fresh clothes. Fresh beginnings."
+            android:textSize="15sp"
+            android:textColor="#64748B"
+            android:layout_marginTop="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E0F2FE"
+            android:padding="20dp"
+            android:layout_marginTop="28dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Laundry made simple."
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="#075985"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Let us take care of your laundry while you focus on what matters."
+                android:textSize="15sp"
+                android:textColor="#334155"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="KSh 450 per basket"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#087EAE"
+                android:layout_marginTop="15dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Blankets are not included."
+                android:textSize="13sp"
+                android:textColor="#64748B"
+                android:layout_marginTop="5dp"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnBookLaundry"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="BOOK LAUNDRY"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#087EAE"
+            android:layout_marginTop="28dp"/>
+
+        <Button
+            android:id="@+id/btnMyOrders"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="MY ORDERS"
+            android:textColor="#087EAE"
+            android:backgroundTint="#E0F2FE"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnProfile"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="MY PROFILE"
+            android:textColor="#087EAE"
+            android:backgroundTint="#E0F2FE"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Thank you for choosing FreshWave!"
+            android:textSize="13sp"
+            android:textColor="#64748B"
+            android:layout_gravity="center"
+            android:layout_marginTop="30dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

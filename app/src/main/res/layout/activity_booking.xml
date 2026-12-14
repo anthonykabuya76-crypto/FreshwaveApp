@@ -1,0 +1,188 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Book Your Laundry"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#075985"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Let FreshWave handle your laundry."
+            android:textSize="15sp"
+            android:textColor="#64748B"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Basket quantity"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#075985"
+            android:layout_marginTop="25dp"/>
+
+        <EditText
+            android:id="@+id/etBasketQuantity"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter number of baskets"
+            android:textColor="#075985"
+            android:textColorHint="#64748B"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:inputType="number"
+            android:backgroundTint="#087EAE"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="KSh 450 per basket. Blankets excluded."
+            android:textSize="13sp"
+            android:textColor="#64748B"
+            android:layout_marginTop="5dp"/>
+
+        <TextView
+            android:id="@+id/tvTotalPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total: KSh 450"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#087EAE"
+            android:layout_marginTop="15dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="How should we receive your laundry?"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#075985"
+            android:layout_marginTop="28dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgDeliveryMethod"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbPickup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pickup from my location"
+                android:textColor="#075985"
+                android:textSize="16sp"
+                android:padding="8dp"/>
+
+            <RadioButton
+                android:id="@+id/rbDropoff"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="I'll drop it off myself"
+                android:textColor="#075985"
+                android:textSize="16sp"
+                android:padding="8dp"/>
+
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Customer details"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#075985"
+            android:layout_marginTop="22dp"/>
+
+        <EditText
+            android:id="@+id/etCustomerName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Full name"
+            android:textColor="#075985"
+            android:textColorHint="#64748B"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:inputType="textPersonName"
+            android:backgroundTint="#087EAE"/>
+
+        <EditText
+            android:id="@+id/etCustomerPhone"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Phone number"
+            android:textColor="#075985"
+            android:textColorHint="#64748B"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:inputType="phone"
+            android:backgroundTint="#087EAE"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/etCustomerLocation"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Location / estate / hostel"
+            android:textColor="#075985"
+            android:textColorHint="#64748B"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:inputType="textPostalAddress"
+            android:backgroundTint="#087EAE"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnServiceDate"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Choose Service Date"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textColor="#075985"
+            android:backgroundTint="#E0F2FE"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/etInstructions"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:gravity="top"
+            android:hint="Special instructions (optional)"
+            android:textColor="#075985"
+            android:textColorHint="#64748B"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:inputType="textMultiLine"
+            android:backgroundTint="#087EAE"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnSubmitBooking"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="CONTINUE TO CONFIRMATION"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#087EAE"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
